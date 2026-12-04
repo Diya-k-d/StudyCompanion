@@ -28,6 +28,7 @@ body {
 
 .chat-user {
     background:#1e293b;
+    color:#f1f5f9;
     padding:12px;
     border-radius:12px;
     margin-bottom:12px;
@@ -35,9 +36,14 @@ body {
 
 .chat-ai {
     background:#111827;
+    color:#f1f5f9;
     padding:12px;
     border-radius:12px;
     margin-bottom:16px;
+}
+
+.chat-user *, .chat-ai * {
+    color:#f1f5f9 !important;
 }
 
 .title {
